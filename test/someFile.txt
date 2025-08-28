@@ -1,0 +1,9 @@
+// ==== Wi-Fi данные ====
+const char* ssid = "KATLAVAN_2";
+const char* password = "1Qaz2Wsx3Edc";
+
+// ==== OpenWeatherMap ====
+const String apiKey = "44ce94f988d536c0d4271b05b8b94b9e";
+const String city = "Wroclaw,PL";   // город + страна
+const String units = "metric";      // metric = °C
+const String url = "http://api.openweathermap.org/data/2.5/weather?q=" + city + "&appid=" + apiKey + "&units=" + units;

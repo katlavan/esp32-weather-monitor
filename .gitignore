@@ -1,0 +1,5 @@
+.pio
+.vscode/
+include/config_private.h
+.DS_Store
+.idea/
